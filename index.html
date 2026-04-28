@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ASL – Français & Autonomie Numérique</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f1e6;
+    color: #2b1b12;
+}
+
+header {
+    background: linear-gradient(135deg, #5b2c16, #b86b2b);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo-asl {
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 50%;
+    animation: tournerLogo 14s linear infinite;
+    box-shadow: 0 0 25px rgba(255, 200, 80, 0.9);
+    background: white;
+    padding: 4px;
+}
+
+@keyframes tournerLogo {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+header h1 {
+    margin: 10px 0 5px;
+    font-size: 2rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+section {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+h2 {
+    color: #8c4a2f;
+    margin-top: 0;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fff7e8;
+    border-left: 6px solid #d88a22;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.video-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Base commune des vidéos */
+video {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    background: black;
+}
+
+/* Vidéo téléphone : format plus étroit */
+.video-phone {
+    max-width: 320px;
+    max-height: 70vh;
+}
+
+/* Vidéo ordinateur : format plus large */
+.video-computer {
+    max-width: 750px;
+    max-height: 70vh;
+}
+
+.contact-box {
+    text-align: center;
+    background: #fff3d8;
+    border: 2px solid #d88a22;
+}
+
+.contact-box strong {
+    font-size: 1.5rem;
+    color: #5b2c16;
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 40px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.08);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #5b2c16;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Adaptation téléphone/tablette */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo-asl {
+        width: 110px;
+        height: 110px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .video-phone {
+        max-width: 260px;
+    }
+
+    .video-computer {
+        max-width: 100%;
+    }
+
+    .whatsapp-button {
+        left: 20px;
+        right: 20px;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="image/logo_asl.png" alt="Logo ASL" class="logo-asl">
+    </div>
+
+    <h1>ASL – Apprendre et Réussir</h1>
+    <p>Français & Autonomie Numérique</p>
+</header>
+
+<section>
+    <p class="intro">
+        L’association ASL accompagne les personnes qui souhaitent apprendre le français
+        et développer leur autonomie numérique, même avec peu ou aucune expérience.
+        <br><br>
+        Avec un téléphone ou un ordinateur, il est possible d’apprendre, comprendre,
+        scanner, envoyer des documents et avancer dans ses démarches.
+    </p>
+</section>
+
+<section>
+    <h2>🇫🇷 Cours de français</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Niveau A2</h3>
+            <p>Comprendre et utiliser des expressions simples.</p>
+            <p>Communiquer dans la vie quotidienne.</p>
+        </div>
+
+        <div class="card">
+            <h3>Niveau B1</h3>
+            <p>Exprimer son opinion.</p>
+            <p>Se débrouiller dans un environnement professionnel.</p>
+        </div>
+
+        <div class="card">
+            <h3>Niveau B2</h3>
+            <p>S’exprimer avec aisance et précision.</p>
+            <p>Comprendre des textes plus complexes.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>📱 Apprendre avec un téléphone</h2>
+    <p>
+        Même sans ordinateur, un téléphone permet déjà de faire beaucoup de choses :
+        comprendre un document, scanner une feuille, envoyer un fichier ou chercher une information.
+    </p>
+
+    <div class="video-box">
+        <video controls class="video-phone">
+            <source src="video/telephone_autonomie_numerique.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+        </video>
+    </div>
+</section>
+
+<section>
+    <h2>💻 Apprendre avec un ordinateur</h2>
+    <p>
+        Pour les personnes qui disposent d’un ordinateur, l’apprentissage se fait pas à pas :
+        clavier, souris, Internet, email, documents et démarches en ligne.
+    </p>
+
+    <div class="video-box">
+        <video controls class="video-computer">
+            <source src="video/ordinateur_autonomie_numerique.mp4" type="video/mp4">
+            Votre navigateur ne peut pas lire cette vidéo.
+        </video>
+    </div>
+</section>
+
+<section>
+    <h2>✅ Pourquoi choisir ASL ?</h2>
+
+    <div class="cards">
+        <div class="card">Accompagnement personnalisé</div>
+        <div class="card">Cours simples et adaptés</div>
+        <div class="card">Ambiance conviviale</div>
+        <div class="card">Objectif : autonomie au quotidien</div>
+    </div>
+</section>
+
+<section class="contact-box">
+    <h2>📞 Contact</h2>
+    <p>Pour une inscription ou une information :</p>
+    <p><strong>06 42 03 54 31</strong></p>
+    <p>📍 2 bis Rue Georges Laroque<br>76300 Sotteville-lès-Rouen</p>
+</section>
+
+<a href="https://wa.me/33642035431" class="whatsapp-button" target="_blank">
+    💬 Contacter sur WhatsApp
+</a>
+
+<footer>
+    ASL – Ensemble, apprendre aujourd’hui pour réussir demain.
+</footer>
+
+</body>
+</html>
