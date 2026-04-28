@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>ASL – Français & Autonomie Numérique</title>
+<title>ALPHAVIE ASL – Français & Autonomie Numérique</title>
 
 <style>
 * {
@@ -22,7 +22,7 @@ header {
     background: linear-gradient(135deg, #5b2c16, #b86b2b);
     color: white;
     text-align: center;
-    padding: 28px 15px;
+    padding: 30px 15px;
 }
 
 .logo-container {
@@ -48,13 +48,23 @@ header {
     to { transform: rotate(360deg); }
 }
 
-header h1 {
+.titre-principal {
+    font-size: 3.2rem;
+    font-weight: bold;
+    letter-spacing: 4px;
     margin: 10px 0 5px;
-    font-size: 2rem;
+    color: #ffd27f;
+    text-shadow: 0 0 14px rgba(255, 200, 80, 0.9);
+}
+
+.sous-titre {
+    margin: 5px 0;
+    font-size: 1.6rem;
+    color: white;
 }
 
 header p {
-    margin: 0;
+    margin: 5px 0 0;
     font-size: 1.1rem;
 }
 
@@ -97,7 +107,6 @@ h2 {
     margin-top: 20px;
 }
 
-/* Base commune des vidéos */
 video {
     width: 100%;
     height: auto;
@@ -108,13 +117,11 @@ video {
     background: black;
 }
 
-/* Vidéo téléphone : format plus étroit */
 .video-phone {
     max-width: 320px;
     max-height: 70vh;
 }
 
-/* Vidéo ordinateur : format plus large */
 .video-computer {
     max-width: 750px;
     max-height: 70vh;
@@ -127,27 +134,31 @@ video {
 }
 
 .contact-box strong {
-    font-size: 1.5rem;
+    font-size: 1.7rem;
     color: #5b2c16;
 }
 
-.whatsapp-button {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
+.sms-button {
+    display: inline-block;
+    margin-top: 15px;
+    background: #d88a22;
     color: white;
-    padding: 15px 20px;
-    border-radius: 40px;
-    font-weight: bold;
+    padding: 14px 22px;
+    border-radius: 35px;
     text-decoration: none;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
-    z-index: 1000;
-    transition: transform 0.3s ease;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
 }
 
-.whatsapp-button:hover {
-    transform: scale(1.08);
+.sms-button:hover {
+    transform: scale(1.05);
+}
+
+.sms-note {
+    margin-top: 12px;
+    font-size: 1rem;
+    color: #5b2c16;
+    font-weight: bold;
 }
 
 footer {
@@ -158,10 +169,14 @@ footer {
     margin-top: 30px;
 }
 
-/* Adaptation téléphone/tablette */
 @media (max-width: 600px) {
-    header h1 {
-        font-size: 1.5rem;
+    .titre-principal {
+        font-size: 2.2rem;
+        letter-spacing: 2px;
+    }
+
+    .sous-titre {
+        font-size: 1.25rem;
     }
 
     .logo-asl {
@@ -181,12 +196,6 @@ footer {
     .video-computer {
         max-width: 100%;
     }
-
-    .whatsapp-button {
-        left: 20px;
-        right: 20px;
-        text-align: center;
-    }
 }
 </style>
 </head>
@@ -198,13 +207,14 @@ footer {
         <img src="image/logo_asl.png" alt="Logo ASL" class="logo-asl">
     </div>
 
-    <h1>ASL – Apprendre et Réussir</h1>
+    <h1 class="titre-principal">ALPHAVIE</h1>
+    <h2 class="sous-titre">ASL – Apprendre et Réussir</h2>
     <p>Français & Autonomie Numérique</p>
 </header>
 
 <section>
     <p class="intro">
-        L’association ASL accompagne les personnes qui souhaitent apprendre le français
+        L’association ALPHAVIE ASL accompagne les personnes qui souhaitent apprendre le français
         et développer leur autonomie numérique, même avec peu ou aucune expérience.
         <br><br>
         Avec un téléphone ou un ordinateur, il est possible d’apprendre, comprendre,
@@ -213,7 +223,7 @@ footer {
 </section>
 
 <section>
-    <h2>🇫🇷 Cours de français</h2>
+    <h2>🇫🇷 Ateliers de français</h2>
 
     <div class="cards">
         <div class="card">
@@ -267,29 +277,36 @@ footer {
 </section>
 
 <section>
-    <h2>✅ Pourquoi choisir ASL ?</h2>
+    <h2>✅ Pourquoi choisir ALPHAVIE ASL ?</h2>
 
     <div class="cards">
         <div class="card">Accompagnement personnalisé</div>
-        <div class="card">Cours simples et adaptés</div>
+        <div class="card">Ateliers simples et adaptés</div>
         <div class="card">Ambiance conviviale</div>
-        <div class="card">Objectif : autonomie au quotidien</div>
+        <div class="card">Objectif : devenir autonome dans la vie quotidienne</div>
     </div>
 </section>
 
 <section class="contact-box">
-    <h2>📞 Contact</h2>
-    <p>Pour une inscription ou une information :</p>
+    <h2>📩 Contact par SMS</h2>
+    <p>Pour une inscription ou une demande d’information :</p>
+
     <p><strong>06 42 03 54 31</strong></p>
+
+    <a href="sms:0642035431" class="sms-button">
+        📱 Envoyer un SMS
+    </a>
+
+    <p class="sms-note">
+        Merci de privilégier le SMS afin d’éviter de déranger pendant les rendez-vous ou les réunions.
+        Nous vous recontacterons dès que possible.
+    </p>
+
     <p>📍 2 bis Rue Georges Laroque<br>76300 Sotteville-lès-Rouen</p>
 </section>
 
-<a href="https://wa.me/33642035431" class="whatsapp-button" target="_blank">
-    💬 Contacter sur WhatsApp
-</a>
-
 <footer>
-    ASL – Ensemble, apprendre aujourd’hui pour réussir demain.
+    ALPHAVIE ASL – Ensemble, apprendre aujourd’hui pour réussir demain.
 </footer>
 
 </body>
